@@ -131,6 +131,14 @@ code { overflow-wrap: anywhere; color: #d3dfef; }
 .footer > p { font-size: 11px; color: #95a5bc; margin-block: 5px; }
 .skip-link { position: absolute; left: 20px; top: -100px; background: white; color: #111; padding: 12px; border-radius: 10px; z-index: 5; }
 .skip-link:focus { top: 10px; }
+.legal { max-width: 860px; padding-block: 80px 60px; }
+.legal h1 { font-size: clamp(36px, 4.5vw, 56px); margin-bottom: 10px; }
+.legal-meta { color: #95a6bc; font-size: 12px; margin: 0 0 35px; }
+.legal-body { padding: 32px 38px; border-radius: 26px; }
+.legal-body h2 { font-size: 18px; font-weight: 550; letter-spacing: -.02em; margin: 30px 0 10px; }
+.legal-body h2:first-child { margin-top: 0; }
+.legal-body p { color: var(--muted); font-size: 14px; line-height: 1.75; margin: 0; }
+.legal-body a { color: #cfe0f2; }
 @media (max-width: 1050px) {
   .shell { width: calc(100% - 56px); }
   .hero { padding-block: 65px; grid-template-columns: 1.1fr 1fr; }
@@ -194,8 +202,10 @@ code { overflow-wrap: anywhere; color: #d3dfef; }
   .closing .button { width: 100%; }
   .footer { margin-top: 8px; padding-top: 40px; }
   .footer-top { flex-wrap: wrap; gap: 8px 20px; padding-bottom: 18px; margin-bottom: 18px; }
-  .footer-top nav { gap: 20px; }
+  .footer-top nav { gap: 8px 20px; flex-wrap: wrap; }
   .footer-top > span { width: 100%; }
+  .legal { padding-block: 45px 30px; }
+  .legal-body { padding: 24px 22px; border-radius: 22px; }
 }
 @media (max-width: 390px) {
   .site-header { gap: 5px; }
